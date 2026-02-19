@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "The god",
+    "author": "kitty cat",
+    "price": 3.99
+  },
+  {
+    "id": 2,
+    "title": "la la land",
+    "author": "Baby blue",
+    "price": 4.82
+  },
+  {
+    "id": 3,
+    "title": "sad boys ",
+    "author": "Mark Lee",
+    "price": 14.5
+  },
+  {
+    "id": 4,
+    "title": "hay girls ",
+    "author": "fristone",
+    "price": 156.5
+  },
+  {
+    "id": 5,
+    "title": "My World",
+    "author": "lovely",
+    "price": 58210.5
+  },
+  {
+    "id": 6,
+    "title": "heart",
+    "author": "bus",
+    "price": 1.5
+  }
+]
